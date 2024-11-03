@@ -27,6 +27,10 @@ As you grow more accustomed to your form and the world around you, you'll be abl
 
 A skill is generally a power that allows you to adapt to different scenarios.
 
+## Empowering a skill.
+
+- Certain skills have empowerments. By allocating additional tails toward a skill, you can enhance and improve the capabilities of the skill.
+
 ## List of learnable skills:
 
 - [Discharge](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-discharge)

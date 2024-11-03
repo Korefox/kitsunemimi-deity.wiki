@@ -96,6 +96,43 @@ You can further enhance this skill by using additional tails.
 
 ---
 
+# [S] Icy Wind
+
+## Description
+
+A chilly breeze is felt around you. Your mana protects you from the lingering effects, but what about everyone else?
+
+## Details
+
+- Requires 3 tails to activate.
+- Slows all enemies down in a nearby radius.
+- Everyone inside the chilled area consume 3 mana per second.
+- If mana cannot be consumed, the entity takes 1 point of damage every second the icy wind lasts.
+
+## Stat Table
+
+| Rank                 | F   | E   | D   | C   | B   | A   | S   | SS  | SSS | X   |
+| -------------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Duration             | 3   | 3   | 4   | 4   | 5   | 5   | 6   | 7   | 8   | 10  |
+| Initial Mana Cost    | 50  | 50  | 60  | 60  | 70  | 70  | 80  | 80  | 90  | 100 |
+| Additional Mana Loss | 9   | 9   | 12  | 12  | 15  | 15  | 18  | 21  | 24  | 30  |
+| Range                | 5   | 5   | 5   | 6   | 6   | 7   | 7   | 8   | 8   | 12  |
+| Slowness Debuff      | I   | I   | I   | I   | I   | II  | II  | II  | II  | III |
+
+## Empower
+
+### Lv1 - Icy Bind
+
+- Requires 2 tails (5 total when using the skill)
+- 33% chance per level of slow debuff inflicted to freeze certain enemies in place for 4 seconds when casting the skill. (Rank X = 99% chance.)
+
+### Lv2 - Polar Vortex
+
+- Requires 5 tails (8 total when using the skill)
+- The area is chilled to a greater degree. Enemies take twice the damage per second.
+- All entities without mana are pulled toward the center of the vortex for the duration of the skill.
+- `Warning:` Spawns snow powder on top of certain blocks within the area of the vortex.
+
 # [S] Mana Break
 
 ## Description
