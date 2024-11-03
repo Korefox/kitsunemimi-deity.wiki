@@ -1,27 +1,27 @@
-# [S] Discharge
+# [S] Yakan Evocation
 
 ## Description
 
-A placeable turret made of mana. The turret periodically damages a nearby enemy.
+A placeable kitsune spirit brought forth using mana. The spirit remains stationary and periodically damages a nearby enemy.
 
 ## Details
 
-- Requires 2 tails in order to use. Tails revert back to idle once the turret despawns.
-- The damage is calculated as: (Base Damage \* Intelligence/50) rounded up.
-- The range is how far the turret can attack enemies.
-- The link length is how far away your character can be from the turret before it forcibly de-spawns.
+- Requires 2 tails in order to use. Tails revert back to idle once the Yakan despawns.
+- Damage is calculated as: (Damage Multiplier \* (Intelligence / 50)) rounded up.
+- Range is how far the turret can attack enemies.
+- Link length determines how far away your character can be from the turret before it forcibly de-spawns.
 - This skill does not target other players in PvP mode.
 
 ## Stat Table
 
 | Rank                      | F   | E   | D   | C    | B    | A    | S   | SS  | SSS | X   |
 | ------------------------- | --- | --- | --- | ---- | ---- | ---- | --- | --- | --- | --- |
-| Attacks Per Second        | 0.2 | 0.2 | 0.2 | 0.2  | 0.3  | 0.3  | 0.3 | 0.4 | 0.5 | 0.5 |
+| Attacks Per Second        | 0.1 | 0.1 | 0.2 | 0.2  | 0.2  | 0.3  | 0.3 | 0.3 | 0.3 | 0.4 |
 | Damage Multiplier         | 1   | 1   | 1   | 1.25 | 1.25 | 1.25 | 1.5 | 1.5 | 1.5 | 1.5 |
-| Link Length (Blocks)      | 3   | 3   | 4   | 4    | 5    | 5    | 6   | 6   | 7   | 10  |
-| Mana Cost                 | 25  | 30  | 40  | 50   | 80   | 100  | 180 | 180 | 180 | 200 |
+| Link Length (Blocks)      | 3   | 3   | 3   | 4    | 4    | 5    | 6   | 6   | 7   | 10  |
+| Mana Cost                 | 25  | 30  | 40  | 50   | 80   | 90   | 90  | 90  | 90  | 100 |
 | Range (Blocks)            | 4   | 4   | 4   | 5    | 5    | 5    | 7   | 8   | 9   | 10  |
-| Spawn Duration (Seconds)  | 4   | 5   | 6   | 7    | 8    | 9    | 10  | 12  | 15  | 20  |
+| Spawn Duration (Seconds)  | 10  | 10  | 10  | 10   | 10   | 10   | 10  | 12  | 15  | 20  |
 | Stun Duration (Seconds)\* | 0   | 0   | 0   | 0    | 0    | 0    | 0.5 | 0.5 | 0.5 | 1   |
 
 > \* Stun duration requires Empowerment Lv3.
@@ -38,12 +38,13 @@ You can further enhance this skill by using additional tails.
 ### Lv2 - Mana Link
 
 - Requires 2 tails (4 total with the skill active).
-- The duration before the turret despawns and the link length is doubled.
+- The duration before the Yakan despawns and the link length is doubled.
 
 ### Lv3 - Paralysis Shot
 
 - Requires 3 tails (5 total with the skill active).
 - Adds a stun to the enemy each time it is struck.
+- Mana cost to summon is doubled.
 
 ---
 
