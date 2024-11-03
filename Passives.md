@@ -1,4 +1,4 @@
-# Passive: Magic Mastery
+# [P] Magic Mastery
 
 ## Description
 Magic is a way of resonating mana that exists in this world with nature, manipulating it with the powers of the caster. An immensely delicate process that requires a high level of concentration, it is no exaggeration to say that those who are proficient in magic casting are that much closer to the laws that make up this world. The greater the variety of magic learned and used, the greater the general understanding of magic. Under the divine protection of Magic Mastery, the user's power and knowledge to control mana will grow deeper.
