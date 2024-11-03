@@ -13,6 +13,7 @@ Description: A Kitsunemimi is basically a cultural reference to fox-eared humans
 ## Form 1 (Single tail)
 
 - Additional Mana (Total): 20
+- Passive: Magic Mastery is obtained.
 - Skill: Fire bolt can be learned.
 - Skill: Meditate can be learned.
 
