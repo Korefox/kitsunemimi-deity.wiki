@@ -12,7 +12,7 @@
 ## Empower
 - You can empower this skill by using additional tails and having the required rank level unlocked.
 
-### Empower level 1 (Repel Force): 
+### Repel Force (Lv 1): 
 - Requires 1 tail (3 total). On contact, certain melee attackers are repelled away from your character.
 
 ## Stat Table:
