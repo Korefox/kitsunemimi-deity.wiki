@@ -1,53 +1,3 @@
-# [S] Yakan Evocation
-
-## Description
-
-A placeable kitsune spirit brought forth using mana. The spirit remains stationary and periodically damages a nearby enemy.
-
-## Details
-
-- Requires 2 tails in order to use. Tails revert back to idle once the Yakan despawns.
-- Damage is calculated as: (Damage Multiplier \* (Intelligence / 50)) rounded up.
-- Range is how far the turret can attack enemies.
-- Link length determines how far away your character can be from the turret before it forcibly de-spawns.
-- This skill does not target other players in PvP mode.
-
-## Stat Table
-
-| Rank                      | F   | E   | D   | C    | B    | A    | S   | SS  | SSS | X   |
-| ------------------------- | --- | --- | --- | ---- | ---- | ---- | --- | --- | --- | --- |
-| Attacks Per Second        | 0.1 | 0.1 | 0.2 | 0.2  | 0.2  | 0.3  | 0.3 | 0.3 | 0.3 | 0.4 |
-| Damage Multiplier         | 1   | 1   | 1   | 1.25 | 1.25 | 1.25 | 1.5 | 1.5 | 1.5 | 1.5 |
-| Link Length (Blocks)      | 3   | 3   | 3   | 4    | 4    | 5    | 6   | 6   | 7   | 10  |
-| Mana Cost                 | 25  | 30  | 40  | 50   | 80   | 90   | 90  | 90  | 90  | 100 |
-| Range (Blocks)            | 4   | 4   | 4   | 5    | 5    | 5    | 7   | 8   | 9   | 10  |
-| Spawn Duration (Seconds)  | 10  | 10  | 10  | 10   | 10   | 10   | 10  | 12  | 15  | 20  |
-| Stun Duration (Seconds)\* | 0   | 0   | 0   | 0    | 0    | 0    | 0.5 | 0.5 | 0.5 | 1   |
-
-> \* Stun duration requires Empowerment Lv3.
-
-## Empower
-
-You can further enhance this skill by using additional tails.
-
-### Lv1 - Mana Sniper
-
-- Requires 1 tail (3 total with the skill active).
-- The attack range of the turret is increased by 60%.
-
-### Lv2 - Mana Link
-
-- Requires 2 tails (4 total with the skill active).
-- The duration before the Yakan despawns and the link length is doubled.
-
-### Lv3 - Paralysis Shot
-
-- Requires 3 tails (5 total with the skill active).
-- Adds a stun to the enemy each time it is struck.
-- Mana cost to summon is doubled.
-
----
-
 # [S] Firebolt
 
 ## Description
@@ -294,5 +244,55 @@ You can further enhance this skill by using additional tails.
 
 - Requires 5 tails (7 total with skill active).
 - Adds a persistent Haste II buff.
+
+---
+
+# [S] Yakan Evocation
+
+## Description
+
+A placeable kitsune spirit brought forth using mana. The spirit remains stationary and periodically damages a nearby enemy.
+
+## Details
+
+- Requires 2 tails in order to use. Tails revert back to idle once the Yakan despawns.
+- Damage is calculated as: (Damage Multiplier \* (Intelligence / 50)) rounded up.
+- Range is how far the turret can attack enemies.
+- Link length determines how far away your character can be from the turret before it forcibly de-spawns.
+- This skill does not target other players in PvP mode.
+
+## Stat Table
+
+| Rank                      | F   | E   | D   | C    | B    | A    | S   | SS  | SSS | X   |
+| ------------------------- | --- | --- | --- | ---- | ---- | ---- | --- | --- | --- | --- |
+| Attacks Per Second        | 0.1 | 0.1 | 0.2 | 0.2  | 0.2  | 0.3  | 0.3 | 0.3 | 0.3 | 0.4 |
+| Damage Multiplier         | 1   | 1   | 1   | 1.25 | 1.25 | 1.25 | 1.5 | 1.5 | 1.5 | 1.5 |
+| Link Length (Blocks)      | 3   | 3   | 3   | 4    | 4    | 5    | 6   | 6   | 7   | 10  |
+| Mana Cost                 | 25  | 30  | 40  | 50   | 80   | 90   | 90  | 90  | 90  | 100 |
+| Range (Blocks)            | 4   | 4   | 4   | 5    | 5    | 5    | 7   | 8   | 9   | 10  |
+| Spawn Duration (Seconds)  | 10  | 10  | 10  | 10   | 10   | 10   | 10  | 12  | 15  | 20  |
+| Stun Duration (Seconds)\* | 0   | 0   | 0   | 0    | 0    | 0    | 0.5 | 0.5 | 0.5 | 1   |
+
+> \* Stun duration requires Empowerment Lv3.
+
+## Empower
+
+You can further enhance this skill by using additional tails.
+
+### Lv1 - Mana Sniper
+
+- Requires 1 tail (3 total with the skill active).
+- The attack range of the turret is increased by 60%.
+
+### Lv2 - Mana Link
+
+- Requires 2 tails (4 total with the skill active).
+- The duration before the Yakan despawns and the link length is doubled.
+
+### Lv3 - Paralysis Shot
+
+- Requires 3 tails (5 total with the skill active).
+- Adds a stun to the enemy each time it is struck.
+- Mana cost to summon is doubled.
 
 ---
