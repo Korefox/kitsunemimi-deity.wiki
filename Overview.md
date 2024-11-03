@@ -11,7 +11,7 @@ Description: A Kitsunemimi is basically a cultural reference to fox-eared humans
 - Intelligence: 5
 - Heart regeneration from food is 10% the regular rate.
 - You lose hunger and saturation at half the regular rate.
-- You begin your origin as a Kitsunemimi Deity in Form 1.
+- You begin your origin as a Kitsunemimi Deity in Form 1. (See below for the different forms)
 
 ## Stat Table
 
@@ -22,54 +22,54 @@ Description: A Kitsunemimi is basically a cultural reference to fox-eared humans
 
 ## Form 1 (Single tail)
 
-- Passive: Magic Mastery is obtained.
-- Skill: Firebolt can be learned.
-- Skill: Meditation can be learned.
+- Passive: [Magic Mastery](https://github.com/Korefox/kitsunemimi-deity/wiki/Passives#p-magic-mastery) is obtained.
+- Skill: [Firebolt](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-firebolt) can be learned.
+- Skill: [Meditation](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-meditation) can be learned.
 
 ## Form 2 (Two tails)
 
-- Skill: Discharge can be learned.
-- Skill: Mana Shield can be learned.
-- Skill: Meditation can be empowered further. Inner Focus can be learned.
-- Skill: Swift Dash can be learned.
+- Skill: [Discharge](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-discharge) can be learned.
+- Skill: [Mana Shield](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-shield) can be learned.
+- Skill: Meditation can be empowered further. [Inner Focus](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---inner-focus) can be learned.
+- Skill: [Swift Dash](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-swift-dash) can be learned.
 
 ## Form 3 (Three tails)
 
-- Skill: Firebolt can be empowered further. Scatter Fire can be learned.
-- Skill: Discharge can be empowered further. Mana Sniper can be learned.
-- Skill: Mana Break can be learned.
-- Skill: Mana Shied can be empowered further. Repel Force can be learned.
+- Skill: Firebolt can be empowered further. [Scatter Fire](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---scatter-flame) can be learned.
+- Skill: Discharge can be empowered further. [Mana Sniper](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---mana-sniper) can be learned.
+- Skill: [Mana Break](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-break) can be learned.
+- Skill: Mana Shied can be empowered further. [Repel Force](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv-1---repel-force) can be learned.
 
 ## Form 4 (Four tails)
 
-- Skill: Discharge can be empowered further. Mana Link can be learned.
-- Skill: Meditation can be empowered further. Pure Focus can be learned.
-- Skill: Mana Break can be empowered further. Corrode Mana can be learned.
+- Skill: Discharge can be empowered further. [Mana Link](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---mana-link) can be learned.
+- Skill: Meditation can be empowered further. [Pure Focus](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---pure-focus) can be learned.
+- Skill: Mana Break can be empowered further. [Corrode Mana](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---corrode-mana) can be learned.
 
 ## Form 5 (Five tails)
 
-- Skill: Discharge can be empowered further. Paralysis Shot can be learned.
-- Skill: Firebolt can be empowered further. Flame Body can be learned.
-- Skill: Swift Dash can be empowered further. Swift Strike can be learned.
+- Skill: Discharge can be empowered further. [Paralysis Shot](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---paralysis-shot) can be learned.
+- Skill: Firebolt can be empowered further. [Flame Body](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---flame-body) can be learned.
+- Skill: Swift Dash can be empowered further. [Swift Strike](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---swift-strike) can be learned.
 
 ## Form 6 (Six tails)
 
-- Skill: Metitation can be empowered further. Mana Reap can be learned.
+- Skill: Metitation can be empowered further. [Mana Reap](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---mana-reap) can be learned.
 
 ## Form 7 (Seven tails)
 
-- Skill: Swift Dash can be empowered further. Swift Mine can be learned.
+- Skill: Swift Dash can be empowered further. [Swift Mine](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---swift-mine) can be learned.
 
 ## Form 8 (Eight tails)
 
-- Skill: Firebolt can be empowered further. Nova Flare can be learned.
+- Skill: Firebolt can be empowered further. [Nova Flare](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---nova-flare) can be learned.
 
 ## Form 9 (Nine tails)
 
-- Skill: Mana Break can be empowered further. Corrode All can be learned.
+- Skill: Mana Break can be empowered further. [Corrode All](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---corrode-all) can be learned.
 
 ## Form 10 (Tenko)
 
 - You are reduced back to 4 tails and become a Tenko.
 - Each tail is now worth "4 tails" when empowering skills.
-- Skill: Mana Break can be empowered further. Atomic Reign can be learned.
+- Skill: Mana Break can be empowered further. [Atomic Destruction](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---atomic-destruction) can be learned.
