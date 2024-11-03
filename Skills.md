@@ -75,18 +75,24 @@ You can further enhance this skill by using additional tails.
 
 ### Lv1 - Corrode Mana
 
+- Requires 1 tail (4 total with this skill active).
 - Inflict the target with a debuff that drains their mana by 10 points per second for 30 seconds.
-- Requires 1 tail (4 total).
 
 ### Lv2 - Corrode All
 
+- Requires 6 tails (9 total with this skill active).
 - Continuously disperse and corrode all mana in the area. Including your own. Lose 100 mana per second. Warning: Destroys Most plant life.
-- Requires 6 tails (9 total).
 
-### Lv3 - Atomic Reign
+### Lv3 - Atomic Destruction
 
-- Any characters who have the capacity for mana are forced into a state of persistent starvation. Nausea II applied to all nearby characters who use mana.
-- Requires 9 tails (12 total).
+- Requires 9 tails (12 total with this skill active).
+- Range 20 blocks.
+- Damages all NPCs in the area by 2 health per second.
+- Your body cannot absorb or manage its own mana. All skills are disabled so long as Atomic Reign is active in the area.
+- Nausea II is applied to all nearby characters who have mana. (Lasts 2 minutes after leaving the area.)
+- `Warning:` Prolonged exposure corrodes your physical body. Max heart loss 1 every minute. (Max hearts may be restored by leaving the area and meditating. 1 heart per minute.)
+- `Warning:` May cause anything living to distort.
+- `Warning:` Rapid hunger loss. Any characters who have the capacity for mana are forced into a state of persistent starvation. (10 points a second.)
 
 ---
 
