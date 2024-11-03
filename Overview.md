@@ -1,6 +1,8 @@
 # Kitsunemimi Deity Origin
 
-Description: A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsunemimi deity, you accumulate power overtime by growing additional tails.
+## Description
+
+A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsunemimi deity, you accumulate power by growing additional tails and enhancing your skills.
 
 ## Starting stats:
 
