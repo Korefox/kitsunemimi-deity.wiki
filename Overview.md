@@ -37,7 +37,7 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 
 ## Form 3 (Three tails)
 
-- Skill: Firebolt can be empowered further. [Scatter Fire](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---scatter-flame) can be learned.
+- Skill: Firebolt can be empowered further. [Malificant Flame](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---malificant-flame) can be learned.
 - Skill: [Icy Wind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-icy-wind) can be learned.
 - Skill: [Mana Break](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-break) can be learned.
 - Skill: Mana Shied can be empowered further. [Repel Force](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv-1---repel-force) can be learned.
@@ -47,11 +47,11 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 
 - Skill: Meditation can be empowered further. [Pure Focus](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---pure-focus) can be learned.
 - Skill: Mana Break can be empowered further. [Corrode Mana](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---corrode-mana) can be learned.
+- Skill: Mana Shield can be empowered further. [Flame Shield](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---flame-shield) can be learned.
 - Skill: Yakan Evocation can be empowered further. [Yakan Link](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---yakan-link) can be learned.
 
 ## Form 5 (Five tails)
 
-- Skill: Firebolt can be empowered further. [Flame Body](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---flame-body) can be learned.
 - Skill: Icy Wind can be empowered further. [Icy Bind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---icy-bind) can be learned.
 - Skill: Swift Dash can be empowered further. [Swift Strike](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---swift-strike) can be learned.
 - Skill: Yakan Evocation can be empowered further. [Yakan Shock](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---yakan-shock) can be learned.
@@ -66,7 +66,7 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 
 ## Form 8 (Eight tails)
 
-- Skill: Firebolt can be empowered further. [Nova Flare](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---nova-flare) can be learned.
+- Skill: Firebolt can be empowered further. [Malificant Flare](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---malificant-flare) can be learned.
 - Skill: Icy Wind can be empowered further. [Polar Vortex](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---polar-vortex) can be learned.
 
 ## Form 9 (Nine tails)
