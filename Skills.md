@@ -17,33 +17,29 @@ A kitsunemimi can emit fire from its tail, known as "kitsune-bi". A ranged offen
 | Additional Mana (Total) | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 10  | 15  |
 | Burn Duration (Seconds) | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  |
 | Damage Multiplier       | 1   | 1   | 1.5 | 1.5 | 2   | 2   | 3   | 3   | 4   | 5   |
-| Mana Cost               | 10  | 10  | 20  | 20  | 30  | 30  | 40  | 50  | 60  | 70  |
+| Mana Cost               | 10  | 10  | 20  | 20  | 30  | 30  | 40  | 40  | 50  | 50  |
 | Range                   | 4   | 4   | 5   | 5   | 6   | 6   | 7   | 7   | 8   | 10  |
 
 ## Empower
 
 You can further enhance this skill by using additional tails.
 
-### Lv1 - Scatter Flame
+### Lv1 - Malificant Flame
 
-- Requires up to 3 tails be available when using the attack.
-- Launches a firebolt for each available tail. One 30 degrees left and right of the original fire bolt.
-- If 2 tails are idle, only 2 shots will fire.
-- If 1 tail is idle, this effect doesn't trigger.
+Your tails are ready to help you in your time of need.
 
-### Lv2 - Flame body
+- Requires 2 additional tails. (3 total)
+- Enemies struck are also withered for the burn duration.
 
-- Requires up to 7 tails.
-- Consumes 1 mana per second. Disables when reaching 0 mana.
-- Adds persistent fire resistance.
-  Requires at least 4 tails remain in use for the resistance to remain active.
-- Same restrictions apply to Scatter flame. 5 tails = 1 firebolt. 6 = 2. 7 = 3.
+### Lv2 - Malificant Flare
 
-### Lv3 - Nova Flare
+Your tails glow intensely. A sudden blast of heat emits from your body, burning all nearby enemies.
 
-- Requires up to 8 tails total.
-- Requires 4 tails be persistently active.
-- All nearby entities take damage and are lit on fire. Triple mana cost. Radius is same as firebolt's Range value.
+- Requires 7 additional tails. (8 total)
+- All nearby entities take damage, are lit on fire, and are withered for the burn duration.
+- Radius is same as firebolt's Range value.
+- Triple mana cost.
+- `Warning:` Can light nearby plants and trees on fire.
 
 ---
 
@@ -162,8 +158,20 @@ You can further enhance this skill by using additional tails.
 
 ### Lv 1 - Repel Force
 
+Using an additional tail, the mana enveloping your body repels any sudden contact instead of absorbing it.
+
 - Requires 1 tail (3 total with skill active).
 - On contact, certain melee attackers are repelled away from your character.
+- Each repel attempt consumes 5 mana.
+- Certain ranged attacks are deflected away from you.
+
+### Lv2 - Flame Shield
+
+Your tails further manipulate the mana envoloping your body and insulate it. Heat is no longer absorbed as your body maintains your current temperature.
+
+- Requires 2 tails (4 total with skill active).
+- Doubles the mana consumption of Mana Shield. Disables when reaching 0 mana.
+- Adds persistent fire resistance.
 
 ---
 
