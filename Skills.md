@@ -47,6 +47,38 @@ You can further enhance this skill by using additional tails.
 
 ---
 
+# [S] Fire Bolt
+
+## Description
+
+A kitsunemimi can emit fire from its tail, known as "kitsune-bi". A ranged offensive spell used to damage and burn enemies.
+
+## Details
+
+- So long as a tail is not in use, this skill can be used.
+
+## Stat Table
+
+| Rank                    | F   | E   | D   | C   | B   | A   | S   | SS  | SSS | X   |
+| ----------------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Additional Mana         | 0   | 1   | 1   | 1   | 1   | 1   | 1   | 1   | 3   | 5   |
+| Additional Mana (Total) | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 10  | 15  |
+| Burn Duration (Seconds) | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  |
+| Damage Multiplier       | 1   | 1   | 1.5 | 1.5 | 2   | 2   | 3   | 3   | 4   | 5   |
+| Mana Cost               | 10  | 10  | 20  | 20  | 30  | 30  | 40  | 50  | 60  | 70  |
+| Range                   | 4   | 4   | 5   | 5   | 6   | 6   | 7   | 7   | 8   | 10  |
+
+## Empower
+
+You can further enhance this skill by using additional tails.
+
+### Lv1 - Scatter Flame
+
+- Requires 2 tails (3 total with the skill active).
+- Launches 3 firebolts. One 30 degrees left and right of the original fire bolt.
+
+---
+
 # [S] Mana Break
 
 ## Description
