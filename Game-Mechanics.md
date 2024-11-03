@@ -2,7 +2,7 @@
 
 Mana is measured in Mana Points (MP). Most magical skills require MP to cast. MP naturally regenerates or can be restored with items and magic.
 
-## How mana works:
+## How mana works
 
 - Naturally regenerates at a constant rate of 1 point per 20 seconds, or 0.05 per second.
   - At night, mana regeneration is tripled, regenerating 1 point per 6.67 seconds or 0.15 per second.
@@ -17,7 +17,7 @@ Mana is measured in Mana Points (MP). Most magical skills require MP to cast. MP
 
 As you grow more accustomed to your form and the world around you, you'll be able to unlock more passives.
 
-## List of obtainable Passives:
+## List of obtainable Passives
 
 - [Magic Mastery](https://github.com/Korefox/kitsunemimi-deity/wiki/Passives#p-magic-mastery)
 
@@ -27,11 +27,11 @@ As you grow more accustomed to your form and the world around you, you'll be abl
 
 A skill is generally a power that allows you to adapt to different scenarios.
 
-## Empowering a skill.
+## Empowering a skill
 
 - Certain skills have empowerments. By allocating additional tails toward a skill, you can enhance and improve the capabilities of the skill.
 
-## List of learnable skills:
+## List of learnable skills
 
 - [Discharge](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-discharge)
 - [Fire Bolt](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-firebolt)
@@ -40,12 +40,12 @@ A skill is generally a power that allows you to adapt to different scenarios.
 - [Meditation](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-meditation)
 - [Swift Dash](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-swift-dash)
 
-## How to enhance skill ranks:
+## How to enhance skill ranks
 
 - You currently don't. I'm thinking of adding requirements where you need to use the skill in certain ways.
 - In the mean time, you can enhance a skill's damage by increasing your intelligence.
 
-## How intelligence works:
+## How intelligence works
 
 - Intelligence increases your power when using certain skills.
 
@@ -55,6 +55,6 @@ A skill is generally a power that allows you to adapt to different scenarios.
 
 We love our fluffy tails. Without them, what would we be?
 
-## How the tails work:
+## How the tails work
 
 - Each tail grown increases your character's total mana and allows you to both empower and use more powers simultaneously.
