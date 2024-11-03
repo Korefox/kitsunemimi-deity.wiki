@@ -269,8 +269,8 @@ A placeable kitsune spirit brought forth using mana. The spirit remains stationa
 | Damage Multiplier         | 1   | 1   | 1   | 1.25 | 1.25 | 1.25 | 1.5 | 1.5 | 1.5 | 1.5 |
 | Link Length (Blocks)      | 3   | 3   | 3   | 4    | 4    | 5    | 6   | 6   | 7   | 10  |
 | Mana Cost                 | 25  | 30  | 40  | 50   | 80   | 90   | 90  | 90  | 90  | 100 |
-| Range (Blocks)            | 4   | 4   | 4   | 5    | 5    | 5    | 7   | 8   | 9   | 10  |
-| Spawn Duration (Seconds)  | 10  | 10  | 10  | 10   | 10   | 10   | 10  | 12  | 15  | 20  |
+| Range (Blocks)            | 4   | 4   | 4   | 6    | 6    | 6    | 8   | 8   | 8   | 10  |
+| Spawn Duration (Seconds)  | 10  | 10  | 10  | 10   | 10   | 10   | 10  | 12  | 15  | 15  |
 | Stun Duration (Seconds)\* | 0   | 0   | 0   | 0    | 0    | 0    | 0.5 | 0.5 | 0.5 | 1   |
 
 > \* Stun duration requires Empowerment Lv3.
@@ -279,17 +279,17 @@ A placeable kitsune spirit brought forth using mana. The spirit remains stationa
 
 You can further enhance this skill by using additional tails.
 
-### Lv1 - Mana Sniper
+### Lv1 - Yakan Sniper
 
 - Requires 1 tail (3 total with the skill active).
-- The attack range of the turret is increased by 60%.
+- The attack range of the turret is increased by 50%.
 
-### Lv2 - Mana Link
+### Lv2 - Yakan Link
 
 - Requires 2 tails (4 total with the skill active).
-- The duration before the Yakan despawns and the link length is doubled.
+- Spawn duration and link length are both increased by 10 seconds.
 
-### Lv3 - Paralysis Shot
+### Lv3 - Yakan Shock
 
 - Requires 3 tails (5 total with the skill active).
 - Adds a stun to the enemy each time it is struck.
