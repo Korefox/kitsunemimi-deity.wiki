@@ -187,7 +187,7 @@ You can further enhance this skill by using additional tails.
 
 ### Lv1 - Inner Focus
 
-- Requires 1 tail (2 total with skill active)
+- Requires 1 tail (2 total with skill active).
 - Slowness is reduced to I.
 
 ### Lv2 - Pure Focus
@@ -227,17 +227,17 @@ You can further enhance this skill by using additional tails.
 
 ### Lv1 - Swift Jump
 
-- Requires 1 tail (3 total).
+- Requires 1 tail (3 total with skill active).
 - Adds a persistent Jump II buff.
 
 ### Lv2 - Swift Strike
 
-- Requires 2 tails (4 total)
+- Requires 2 tails (4 total with skill active).
 - Adds a persistent strength II buff.
 
 ### Lv3 - Swift Mine
 
-- Requires 4 tails (6 total)
+- Requires 4 tails (6 total with skill active).
 - Adds a persistent Haste II buff.
 
 ---
