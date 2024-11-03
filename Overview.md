@@ -4,7 +4,7 @@ Description: A Kitsunemimi is basically a cultural reference to fox-eared humans
 
 ## Starting stats:
 
-> This does not include stats from initial tails, skills, or passives unlocked in the beginning.
+> `Note:` This does not include stats given from initial tails, skills, or passives unlocked in the beginning.
 
 - Hearts: 9
 - Mana: 10
@@ -23,49 +23,52 @@ Description: A Kitsunemimi is basically a cultural reference to fox-eared humans
 ## Form 1 (Single tail)
 
 - Passive: Magic Mastery is obtained.
-- Skill: Fire bolt can be learned.
-- Skill: Meditate can be learned.
+- Skill: Firebolt can be learned.
+- Skill: Meditation can be learned.
 
-## Form 2 (two tails)
+## Form 2 (Two tails)
 
 - Skill: Discharge can be learned.
 - Skill: Mana Shield can be learned.
 - Skill: Meditation can be empowered further. Inner Focus can be learned.
 - Skill: Swift Dash can be learned.
 
-## Form 3 (three tails)
+## Form 3 (Three tails)
 
-- Skill: Mana Break can be learned.
+- Skill: Firebolt can be empowered further. Scatter Fire can be learned.
 - Skill: Discharge can be empowered further. Mana Sniper can be learned.
+- Skill: Mana Break can be learned.
 - Skill: Mana Shied can be empowered further. Repel Force can be learned.
 
-## Form 4 (four tails)
+## Form 4 (Four tails)
 
 - Skill: Discharge can be empowered further. Mana Link can be learned.
 - Skill: Meditation can be empowered further. Pure Focus can be learned.
 - Skill: Mana Break can be empowered further. Corrode Mana can be learned.
 
-## Form 5 (five tails)
+## Form 5 (Five tails)
 
-- - Skill: Swift Dash can be empowered further. Swift Mine can be learned.
+- Skill: Discharge can be empowered further. Paralysis Shot can be learned.
+- Skill: Firebolt can be empowered further. Flame Body can be learned.
+- Skill: Swift Dash can be empowered further. Swift Strike can be learned.
 
-## Form 6 (six tails)
+## Form 6 (Six tails)
 
-- None.
+- Skill: Metitation can be empowered further. Mana Reap can be learned.
 
-## Form 7 (seven tails)
+## Form 7 (Seven tails)
 
-- None.
+- Skill: Swift Dash can be empowered further. Swift Mine can be learned.
 
-## Form 8 (eight tails)
+## Form 8 (Eight tails)
 
-- None.
+- Skill: Firebolt can be empowered further. Nova Flare can be learned.
 
-## Form 9 (nine tails)
+## Form 9 (Nine tails)
 
 - Skill: Mana Break can be empowered further. Corrode All can be learned.
 
-## Form 10 (four tails - Tenko)
+## Form 10 (Tenko)
 
 - You are reduced back to 4 tails and become a Tenko.
 - Each tail is now worth "4 tails" when empowering skills.

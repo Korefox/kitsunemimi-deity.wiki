@@ -6,7 +6,7 @@ A placeable turret made of mana. The turret periodically damages a nearby enemy.
 
 ## Details
 
-- Requires 2 tails in order to use.
+- Requires 2 tails in order to use. Tails revert back to idle once the turret despawns.
 - The damage is calculated as: (Base Damage \* Intelligence/50) rounded up.
 - The range is how far the turret can attack enemies, as well as how far you can move before it forcibly de-spawns.
 - The link length is how far away your character can be from the turret before it forcibly de-spawns.
@@ -47,7 +47,7 @@ You can further enhance this skill by using additional tails.
 
 ---
 
-# [S] Fire Bolt
+# [S] Firebolt
 
 ## Description
 
@@ -56,6 +56,7 @@ A kitsunemimi can emit fire from its tail, known as "kitsune-bi". A ranged offen
 ## Details
 
 - Requires 1 tail to activate.
+- Damage calculation is: (Damage Multiplier \* (Int / 50))
 
 ## Stat Table
 
@@ -74,8 +75,24 @@ You can further enhance this skill by using additional tails.
 
 ### Lv1 - Scatter Flame
 
-- Requires 2 tails (3 total with the skill active).
-- Launches 3 firebolts. One 30 degrees left and right of the original fire bolt.
+- Requires up to 3 tails be available when using the attack.
+- Launches a firebolt for each available tail. One 30 degrees left and right of the original fire bolt.
+- If 2 tails are idle, only 2 shots will fire.
+- If 1 tail is idle, this effect doesn't trigger.
+
+### Lv2 - Flame body
+
+- Requires up to 7 tails.
+- Consumes 1 mana per second. Disables when reaching 0 mana.
+- Adds persistent fire resistance.
+  Requires at least 4 tails remain in use for the resistance to remain active.
+- Same restrictions apply to Scatter flame. 5 tails = 1 firebolt. 6 = 2. 7 = 3.
+
+### Lv3 - Nova Flare
+
+- Requires up to 8 tails total.
+- Requires 4 tails be persistently active.
+- All nearby entities take damage and are lit on fire. Triple mana cost. Radius is same as firebolt's Range value.
 
 ---
 
@@ -232,12 +249,12 @@ You can further enhance this skill by using additional tails.
 
 ### Lv2 - Swift Strike
 
-- Requires 2 tails (4 total with skill active).
+- Requires 3 tails (5 total with skill active).
 - Adds a persistent strength II buff.
 
 ### Lv3 - Swift Mine
 
-- Requires 4 tails (6 total with skill active).
+- Requires 5 tails (7 total with skill active).
 - Adds a persistent Haste II buff.
 
 ---
