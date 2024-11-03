@@ -201,3 +201,43 @@ You can further enhance this skill by using additional tails.
 - Mana recovery rate is further enhanced. (Doubled)
 - You absorb mana too quickly. Nearby life takes damage over time.
 - `Warning:` May remove nearby grass and plants near your character.
+
+---
+
+# [S] Swift Dash
+
+## Decription
+
+Focus mana into your legs to propel you in a direction.
+
+## Details
+
+- Requires 2 tails in order to activate.
+- Movement speed multiplier stacks with Speed potion effects.
+
+## Stat Table
+
+| Rank                    | F   | E   | D   | C   | B   | A   | S   | SS  | SSS | X   |
+| ----------------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Movement Speed Increase | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 | 1.6 | 1.7 | 1.8 | 1.9 | 2.0 |
+
+## Empower
+
+You can further enhance this skill by using additional tails.
+
+### Lv1 - Swift Jump
+
+- Requires 1 tail (3 total).
+- Adds a persistent Jump II buff.
+
+### Lv2 - Swift Strike
+
+- Requires 2 tails (4 total)
+- Adds a persistent strength II buff.
+
+### Lv3 - Swift Mine
+
+- Requires 4 tails (6 total)
+- Adds a persistent Haste II buff.
+
+---
