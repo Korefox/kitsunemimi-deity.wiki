@@ -37,7 +37,7 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 
 ## Form 3 (Three tails)
 
-- Skill: Firebolt can be empowered further. [Malificant Flame](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---malificant-flame) can be learned.
+- Skill: Firebolt can be empowered further. [Maleficant Flame](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---maleficant-flame) can be learned.
 - Skill: [Icy Wind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-icy-wind) can be learned.
 - Skill: [Mana Break](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-break) can be learned.
 - Skill: Mana Shied can be empowered further. [Repel Force](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv-1---repel-force) can be learned.
@@ -66,7 +66,7 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 
 ## Form 8 (Eight tails)
 
-- Skill: Firebolt can be empowered further. [Malificant Flare](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---malificant-flare) can be learned.
+- Skill: Firebolt can be empowered further. [Maleficant Flare](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---maleficant-flare) can be learned.
 - Skill: Icy Wind can be empowered further. [Polar Vortex](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---polar-vortex) can be learned.
 
 ## Form 9 (Nine tails)

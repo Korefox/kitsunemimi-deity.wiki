@@ -24,14 +24,14 @@ A kitsunemimi can emit fire from its tail, known as "kitsune-bi". A ranged offen
 
 You can further enhance this skill by using additional tails.
 
-### Lv1 - Malificant Flame
+### Lv1 - Maleficant Flame
 
 Your tails are ready to help you in your time of need.
 
 - Requires 2 additional tails. (3 total)
 - Enemies struck are also withered for the burn duration.
 
-### Lv2 - Malificant Flare
+### Lv2 - Maleficant Flare
 
 Your tails glow intensely. A sudden blast of heat emits from your body, burning all nearby enemies.
 
