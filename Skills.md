@@ -8,7 +8,7 @@ A placeable turret made of mana. The turret periodically damages a nearby enemy.
 
 - Requires 2 tails in order to use. Tails revert back to idle once the turret despawns.
 - The damage is calculated as: (Base Damage \* Intelligence/50) rounded up.
-- The range is how far the turret can attack enemies, as well as how far you can move before it forcibly de-spawns.
+- The range is how far the turret can attack enemies.
 - The link length is how far away your character can be from the turret before it forcibly de-spawns.
 - This skill does not target other players in PvP mode.
 
