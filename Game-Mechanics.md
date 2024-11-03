@@ -33,12 +33,12 @@ A skill is generally a power that allows you to adapt to different scenarios.
 
 ## List of learnable skills
 
-- [Discharge](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-discharge)
 - [Fire Bolt](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-firebolt)
 - [Mana Break](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-break)
 - [Mana Shield](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-shield)
 - [Meditation](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-meditation)
 - [Swift Dash](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-swift-dash)
+- [Yakan Evocation](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-yakan-evocation)
 
 ## How to enhance skill ranks
 
