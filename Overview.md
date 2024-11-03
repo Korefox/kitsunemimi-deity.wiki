@@ -30,31 +30,31 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 
 ## Form 2 (Two tails)
 
-- Skill: [Discharge](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-discharge) can be learned.
 - Skill: [Mana Shield](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-shield) can be learned.
 - Skill: Meditation can be empowered further. [Inner Focus](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---inner-focus) can be learned.
 - Skill: [Swift Dash](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-swift-dash) can be learned.
+- Skill: [Yakan Evocation](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-yakan-evocation) can be learned.
 
 ## Form 3 (Three tails)
 
 - Skill: Firebolt can be empowered further. [Scatter Fire](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---scatter-flame) can be learned.
-- Skill: Discharge can be empowered further. [Mana Sniper](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---mana-sniper) can be learned.
+- Skill: [Icy Wind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-icy-wind) can be learned.
 - Skill: [Mana Break](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-break) can be learned.
 - Skill: Mana Shied can be empowered further. [Repel Force](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv-1---repel-force) can be learned.
-- Skill: [Icy Wind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-icy-wind) can be learned.
+- Skill: Yakan Evocation can be empowered further. [Yakan Sniper](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---yakan-sniper) can be learned.
 
 ## Form 4 (Four tails)
 
-- Skill: Discharge can be empowered further. [Mana Link](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---mana-link) can be learned.
 - Skill: Meditation can be empowered further. [Pure Focus](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---pure-focus) can be learned.
 - Skill: Mana Break can be empowered further. [Corrode Mana](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---corrode-mana) can be learned.
+- Skill: Yakan Evocation can be empowered further. [Yakan Link](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---yakan-link) can be learned.
 
 ## Form 5 (Five tails)
 
-- Skill: Discharge can be empowered further. [Paralysis Shot](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---paralysis-shot) can be learned.
 - Skill: Firebolt can be empowered further. [Flame Body](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---flame-body) can be learned.
 - Skill: Icy Wind can be empowered further. [Icy Bind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---icy-bind) can be learned.
 - Skill: Swift Dash can be empowered further. [Swift Strike](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---swift-strike) can be learned.
+- Skill: Yakan Evocation can be empowered further. [Yakan Shock](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---yakan-shock) can be learned.
 
 ## Form 6 (Six tails)
 
