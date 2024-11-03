@@ -33,7 +33,8 @@ A skill is generally a power that allows you to adapt to different scenarios.
 
 ## List of learnable skills
 
-- [Fire Bolt](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-firebolt)
+- [Firebolt](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-firebolt)
+- [Icy Wind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-icy-wind)
 - [Mana Break](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-break)
 - [Mana Shield](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-shield)
 - [Meditation](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-meditation)
