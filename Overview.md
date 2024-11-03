@@ -8,6 +8,7 @@ Description: A Kitsunemimi is basically a cultural reference to fox-eared humans
 - Intelligence: 5
 - Heart regeneration from food is 10% the regular rate.
 - You lose hunger and saturation at half the regular rate.
+- You begin your origin as a Kitsunemimi Deity in Form 1.
 
 ## Form 1 (Single tail)
 
