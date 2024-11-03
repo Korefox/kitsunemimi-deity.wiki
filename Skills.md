@@ -55,7 +55,7 @@ A kitsunemimi can emit fire from its tail, known as "kitsune-bi". A ranged offen
 
 ## Details
 
-- So long as a tail is not in use, this skill can be used.
+- Requires 1 tail to activate.
 
 ## Stat Table
 
