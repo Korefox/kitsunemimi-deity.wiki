@@ -1,14 +1,14 @@
-# Skill: Mana shield
+# [S] Mana shield
 
 ## Description
 
 - Creates a powerful protective field using the power of mana in order to defend against enemy attacks. It is effective against both physical attacks and magic attacks. The more understanding you have in using mana, the less mana you will use to defend.
 
-## Overview
+## Details
 
-- This skill requires 2 tails in order to activate.
-- This skill consumes 0.5 mana per second while active.
-- This skill does not take armor value into effect when absorbing damage.
+- Requires 2 tails in order to activate.
+- Consumes 0.5 mana per second while active.
+- Does not take armor value into account when absorbing damage.
 
 ## Empower
 
