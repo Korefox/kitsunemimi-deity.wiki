@@ -115,21 +115,21 @@ You can further enhance this skill by using additional tails.
 
 ### Lv1 - Corrode Mana
 
-- Requires 1 tail (4 total with this skill active).
+- Requires 1 additional tail. (4 total with this skill active).
 - Inflict the target with a debuff that drains their mana by 10 points per second for 30 seconds.
 
 ### Lv2 - Corrode All
 
-- Requires 6 tails (9 total with this skill active).
+- Requires 6 additional tails. (9 total with this skill active).
 - Continuously disperse and corrode all mana in the area. Including your own. Lose 100 mana per second. Warning: Destroys Most plant life.
 
 ### Lv3 - Atomic Destruction
 
-- Requires 9 tails (12 total with this skill active).
+- Requires 9 additional tails. (12 total with this skill active).
 - Range 20 blocks.
 - Damages all NPCs in the area by 2 health per second.
-- Your body cannot absorb or manage its own mana. All skills are disabled so long as Atomic Reign is active in the area.
-- Nausea II is applied to all nearby characters who have mana. (Lasts 2 minutes after leaving the area.)
+- Your body cannot absorb or manage its own mana. All other skills are disabled so long as Atomic Reign is active in the area.
+- Persistent Nausea II debuff applied to all nearby characters. (Duration: 2 minutes.)
 - `Warning:` Prolonged exposure corrodes your physical body. Max heart loss 1 every minute. (Max hearts may be restored by leaving the area and meditating. 1 heart per minute.)
 - `Warning:` May cause anything living to distort.
 - `Warning:` Rapid hunger loss. Any characters who have the capacity for mana are forced into a state of persistent starvation. (10 points a second.)
@@ -225,7 +225,7 @@ The tails guide you, your burdens melt away.
 
 Your tails forcibly absorb the mana around you. You feel enlightened, despite your surroundings withering away.
 
-- Requires 5 tails (6 total with skill active)
+- Requires 5 additional tails. (6 total with skill active)
 - Mana recovery rate is further enhanced. (Doubled)
 - `Warning:` May remove nearby grass and plants near your character.
 
@@ -254,17 +254,17 @@ You can further enhance this skill by using additional tails.
 
 ### Lv1 - Swift Jump
 
-- Requires 1 tail (3 total with skill active).
+- Requires 1 additional tail. (3 total with skill active).
 - Adds a persistent Jump II buff.
 
 ### Lv2 - Swift Strike
 
-- Requires 3 tails (5 total with skill active).
+- Requires 3 additional tails. (5 total with skill active).
 - Adds a persistent strength II buff.
 
 ### Lv3 - Swift Mine
 
-- Requires 5 tails (7 total with skill active).
+- Requires 5 additional tails. (7 total with skill active).
 - Adds a persistent Haste II buff.
 
 ---
@@ -277,7 +277,8 @@ A placeable kitsune spirit brought forth using mana. The spirit remains stationa
 
 ## Details
 
-- Requires 2 tails in order to use. Tails revert back to idle once the Yakan despawns.
+- Requires 2 tails in order to use.
+- Tails revert back to idle once the Yakan despawns.
 - Damage is calculated as: (Damage Multiplier \* (Intelligence / 50)) rounded up.
 - Prioritizes the closest enemy to the turret first.
 - Range determines how distant an enemy can be from the Yakan before a strike can occur.
@@ -305,18 +306,18 @@ You can further enhance this skill by using additional tails.
 
 ### Lv1 - Yakan Sniper
 
-- Requires 1 tail (3 total with the skill active).
+- Requires 1 additional tail. (3 total with the skill active).
 - The attack range of the turret is increased by 50%.
 
 ### Lv2 - Yakan Link
 
-- Requires 2 tails (4 total with the skill active).
+- Requires 2 additional tail. (4 total with the skill active).
 - Spawn duration is increased by 10 seconds.
 - Link length is doubled.
 
 ### Lv3 - Yakan Shock
 
-- Requires 3 tails (5 total with the skill active).
+- Requires 3 additional tail. (5 total with the skill active).
 - Adds a stun to certain enemies each time they're struck.
 - Mana cost for each attack is doubled.
 
