@@ -58,7 +58,7 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 
 ## Form 6 (Six tails)
 
-- Skill: Metitation can be empowered further. [Mana Reap](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---mana-reap) can be learned.
+- Skill: Meditation can be empowered further. [Mana Reap](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---mana-reap) can be learned.
 
 ## Form 7 (Seven tails)
 
