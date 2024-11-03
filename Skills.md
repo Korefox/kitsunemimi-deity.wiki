@@ -264,15 +264,16 @@ A placeable kitsune spirit brought forth using mana. The spirit remains stationa
 
 ## Stat Table
 
-| Rank                      | F   | E   | D   | C    | B    | A    | S   | SS  | SSS | X   |
-| ------------------------- | --- | --- | --- | ---- | ---- | ---- | --- | --- | --- | --- |
-| Attacks Per Second        | 0.1 | 0.1 | 0.2 | 0.2  | 0.2  | 0.3  | 0.3 | 0.3 | 0.3 | 0.4 |
-| Damage Multiplier         | 1   | 1   | 1   | 1.25 | 1.25 | 1.25 | 1.5 | 1.5 | 1.5 | 1.5 |
-| Link Length (Blocks)      | 3   | 3   | 3   | 4    | 4    | 5    | 6   | 6   | 7   | 10  |
-| Mana Cost                 | 25  | 30  | 40  | 50   | 80   | 90   | 90  | 90  | 90  | 100 |
-| Range (Blocks)            | 4   | 4   | 4   | 6    | 6    | 6    | 8   | 8   | 8   | 10  |
-| Spawn Duration (Seconds)  | 10  | 10  | 10  | 10   | 10   | 10   | 10  | 12  | 15  | 15  |
-| Stun Duration (Seconds)\* | 0   | 0   | 0   | 0    | 0    | 0    | 0.5 | 0.5 | 0.5 | 1   |
+| Rank                      | F   | E   | D   | C   | B    | A    | S   | SS  | SSS | X   |
+| ------------------------- | --- | --- | --- | --- | ---- | ---- | --- | --- | --- | --- |
+| Attacks Per Second        | 0.1 | 0.1 | 0.2 | 0.2 | 0.2  | 0.3  | 0.3 | 0.3 | 0.3 | 0.4 |
+| Damage Multiplier         | 1   | 1   | 1   | 1   | 1.25 | 1.25 | 1.5 | 1.5 | 1.5 | 1.5 |
+| Link Length (Blocks)      | 3   | 4   | 4   | 4   | 4    | 5    | 6   | 7   | 8   | 10  |
+| Initial Mana Cost         | 15  | 20  | 25  | 30  | 40   | 50   | 50  | 50  | 50  | 50  |
+| Mana cost per attack      | 2   | 2   | 2   | 3   | 3    | 3    | 4   | 4   | 4   | 5   |
+| Range (Blocks)            | 4   | 4   | 4   | 6   | 6    | 6    | 8   | 8   | 8   | 10  |
+| Spawn Duration (Seconds)  | 10  | 10  | 10  | 10  | 10   | 10   | 10  | 12  | 15  | 15  |
+| Stun Duration (Seconds)\* | 0   | 0   | 0   | 0   | 0    | 0    | 0.5 | 0.5 | 0.5 | 1   |
 
 > \* Stun duration requires Empowerment Lv3.
 
@@ -288,12 +289,13 @@ You can further enhance this skill by using additional tails.
 ### Lv2 - Yakan Link
 
 - Requires 2 tails (4 total with the skill active).
-- Spawn duration and link length are both increased by 10 seconds.
+- Spawn duration is increased by 10 seconds.
+- Link length is doubled.
 
 ### Lv3 - Yakan Shock
 
 - Requires 3 tails (5 total with the skill active).
-- Adds a stun to the enemy each time it is struck.
-- Mana cost to summon is doubled.
+- Adds a stun to certain enemies each time they're struck.
+- Mana cost for each attack is doubled.
 
 ---
