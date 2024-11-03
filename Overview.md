@@ -41,6 +41,7 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 - Skill: Discharge can be empowered further. [Mana Sniper](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---mana-sniper) can be learned.
 - Skill: [Mana Break](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-mana-break) can be learned.
 - Skill: Mana Shied can be empowered further. [Repel Force](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv-1---repel-force) can be learned.
+- Skill: [Icy Wind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#s-icy-wind) can be learned.
 
 ## Form 4 (Four tails)
 
@@ -52,6 +53,7 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 
 - Skill: Discharge can be empowered further. [Paralysis Shot](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---paralysis-shot) can be learned.
 - Skill: Firebolt can be empowered further. [Flame Body](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---flame-body) can be learned.
+- Skill: Icy Wind can be empowered further. [Icy Bind](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv1---icy-bind) can be learned.
 - Skill: Swift Dash can be empowered further. [Swift Strike](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---swift-strike) can be learned.
 
 ## Form 6 (Six tails)
@@ -65,6 +67,7 @@ A Kitsunemimi is basically a cultural reference to fox-eared humans. As a kitsun
 ## Form 8 (Eight tails)
 
 - Skill: Firebolt can be empowered further. [Nova Flare](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv3---nova-flare) can be learned.
+- Skill: Icy Wind can be empowered further. [Polar Vortex](https://github.com/Korefox/kitsunemimi-deity/wiki/Skills#lv2---polar-vortex) can be learned.
 
 ## Form 9 (Nine tails)
 
