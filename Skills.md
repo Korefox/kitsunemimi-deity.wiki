@@ -257,7 +257,8 @@ A placeable kitsune spirit brought forth using mana. The spirit remains stationa
 
 - Requires 2 tails in order to use. Tails revert back to idle once the Yakan despawns.
 - Damage is calculated as: (Damage Multiplier \* (Intelligence / 50)) rounded up.
-- Range is how far the turret can attack enemies.
+- Prioritizes the closest enemy to the turret first.
+- Range determines how distant an enemy can be from the Yakan before a strike can occur.
 - Link length determines how far away your character can be from the turret before it forcibly de-spawns.
 - This skill does not target other players in PvP mode.
 
