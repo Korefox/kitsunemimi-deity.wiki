@@ -13,6 +13,6 @@ Magic is a way of resonating mana that exists in this world with nature, manipul
 | -------------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Intelligence | 5 | 5 | 5 | 5 | 10 | 10 | 10 | 10 | 15 | 15 |
 | Intelligence (Total) | 5 | 10 | 15 | 20 | 30 | 40 | 50 | 60 | 75 | 90 |
+| Magic Balance | 1.0 | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 | 1.6 | 1.7 | 1.8 | 2.0 |
 | Mana | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
 | Mana (Total) | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
-| Magic Balance | 1.0 | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 | 1.6 | 1.7 | 1.8 | 2.0 |
